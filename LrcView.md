@@ -14,3 +14,5 @@
   
 
 **# #   目前所剩下的任务：为显示模块，和弦键与字对照，无法实现；**
+
+![sd](https://github.com/LABELNET/LrcView/blob/master/%E4%BD%A0%E7%88%B1%E6%88%91%E5%83%8F%E8%B0%81.png?raw=true)
